@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #4FBDBA; /* soft teal */
+    padding: 10px;
+    color: white;
+}
+
+.brand {
+    font-weight: bolder;
+    width: 20%;
+    text-align: center;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #FFF8DC; /* cornsilk */
+}
+
+.search-bar {
+    width: 60%;
+}
+
+.search-bar input {
+    width: 50%;
+    background-color: #E0F7FA; /* light cyan */
+    color: #333;
+}
+
+input::placeholder {
+    padding: 10px;
+    font-weight: bold;
+}
+
+.cart {
+    width: 20%;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #FFF8DC; /* cornsilk */
+}
+
+.nav-bar-wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #3C8DAD; /* cool blue */
+    color: #f0f8ff;
+    font-weight: bold;
+    width: 60%;
+    margin-left: 20%;
+    border-radius: 10px;
+}
+
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.img img{
+    width: 300px;
+    height: 300px;
+}
+.con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
